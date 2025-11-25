@@ -31,14 +31,14 @@ The report enables stakeholders to:
 
 ## 3. Dashboard Preview
 
-```
-![Dashboard Preview - Home](/mnt/data/blinkit 1.png)
-![Dashboard Preview - Sales Overview](/mnt/data/blinkit 2.png)
-![Dashboard Preview - Customer](/mnt/data/blinkit 3.png)
-![Dashboard Preview - Feedback](/mnt/data/blinkit 4.png)
-![Dashboard Preview - Inventory](/mnt/data/blinkit 5.png)
-![Dashboard Preview - Marketing](/mnt/data/blinkit 6.png)
-```
+
+<img width="1311" height="738" alt="blinkit 1" src="https://github.com/user-attachments/assets/33c27757-cc98-4b24-9780-5c5503471241" />
+<img width="1308" height="718" alt="blinkit 2" src="https://github.com/user-attachments/assets/63af818e-7fb1-436c-9a52-36f50ea9ffb5" />
+<img width="1310" height="713" alt="blinkit 3" src="https://github.com/user-attachments/assets/36c3eeef-0080-45ec-bc07-c6b17eec2a5f" />
+<img width="1297" height="708" alt="blinkit 4" src="https://github.com/user-attachments/assets/3e362754-ce42-4f27-86c4-43b0f8a46c70" />
+<img width="1303" height="701" alt="blinkit 5" src="https://github.com/user-attachments/assets/9283764a-6dc0-4be8-9423-1549e96be7b4" />
+<img width="1308" height="706" alt="blinkit 6" src="https://github.com/user-attachments/assets/be74352e-2a50-486a-b3e6-ae0c5d0a2ecd" />
+
 
 ## 4. Key Features
 
